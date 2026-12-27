@@ -1,0 +1,51 @@
+body{
+    background: slategray;
+    color:white;
+    text-align: center;
+    font-weight: bolder;
+    font-family: Brush Script MT;
+    font-size: min(18px);
+    padding:16px;
+    min-height: 100vh;
+}
+
+#tree{
+    position: relative;
+    width:fit-content;
+    margin: 16px auto;
+}
+
+#treeImg{
+    display:block;
+    width:300px;
+    max-width: 80vw;
+    height:auto;
+}
+
+#tree.placing{
+    outline:3px dashed gold;
+}
+
+button{
+    background-color:rgb(101, 2, 21);
+    border: 3px solid rgb(216, 184, 0);
+    color:rgb(216, 184, 0);
+    font-weight: bold;
+    padding:1%;
+
+}
+
+
+.gift{
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover{
+    transform: translate(-50%, -50%) scale(1.2);
+}
+
+#tree.placing.gift{
+    pointer-events: none;
+}
