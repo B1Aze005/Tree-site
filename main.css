@@ -1,6 +1,8 @@
 body{
-    background: slategray;
-    color:white;
+    background: rgb(255, 255, 255);
+    background-image: url(snow.png);
+     background-size: 100% 120px, 60px 60px;
+    color:slateblue;
     text-align: center;
     font-weight: bolder;
     font-family: Brush Script MT;
@@ -36,6 +38,10 @@ button{
 }
 
 
+button:hover{
+    cursor: pointer;
+}
+
 .gift{
     position: absolute;
     width: 10%;
@@ -46,6 +52,59 @@ button{
     transform: translate(-50%, -50%) scale(1.2);
 }
 
-#tree.placing.gift{
+#tree.placing .gift{
     pointer-events: none;
+}
+
+
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
+}
+
+audio{
+    position:fixed;
+    top: 8px;
+    left:0px;
+    color:#e5f3e9;
+   /* background-color: crimson;
+    border: 3px solid gold;*/
+    border-radius: 2px;
+    filter: sepia(100%) saturate(300%);
+}
+
+#writeBox, #readBox{
+    background-color:rgb(120, 4, 27);
+    border: 3px dashed rgb(179, 152, 2);
+    color:rgb(255, 217, 3);
+    font-weight: bolder;
+
+}
+
+#escriben{
+    display:grid;
+    grid-template-rows: 1fr 1fr 1fr 2fr;
+    gap: 2.5em;
 }
